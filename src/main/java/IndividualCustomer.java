@@ -1,4 +1,3 @@
-
 import java.time.LocalDate;
 
 public class IndividualCustomer extends Customer{

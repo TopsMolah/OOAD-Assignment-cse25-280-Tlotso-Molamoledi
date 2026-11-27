@@ -1,4 +1,3 @@
-
 public class SavingsAccount extends Account implements InterestBearing{
     private static final double RATE = 0.0005;
 

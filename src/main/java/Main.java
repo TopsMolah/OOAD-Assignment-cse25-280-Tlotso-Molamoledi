@@ -1,4 +1,3 @@
-
 public class Main{
     public static void main(String[] args){
         IndividualCustomer c = new IndividualCustomer("C001","Tlotso","Molamoledi","Parakarungu","767474790");

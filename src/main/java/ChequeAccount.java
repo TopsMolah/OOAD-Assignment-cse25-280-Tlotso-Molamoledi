@@ -1,4 +1,3 @@
-
 public class ChequeAccount extends Account implements Withdrawable {
     private final String employerName;
     private final String employerAddress;

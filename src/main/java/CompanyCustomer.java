@@ -1,4 +1,3 @@
-
 public class CompanyCustomer extends Customer{
     private final String companyName;
     private String registrationNumber;

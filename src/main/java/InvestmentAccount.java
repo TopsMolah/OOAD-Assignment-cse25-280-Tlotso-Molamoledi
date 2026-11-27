@@ -1,6 +1,4 @@
-
- 
- public class InvestmentAccount extends Account implements Withdrawable, InterestBearing{
+public class InvestmentAccount extends Account implements Withdrawable, InterestBearing{
     private static final double RATE = 0.05;
     public static final double MIN_OPENING  =500.00;
     
