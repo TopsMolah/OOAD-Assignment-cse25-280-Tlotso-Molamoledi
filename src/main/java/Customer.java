@@ -1,6 +1,8 @@
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import java.security.MessageDigest;
+import java.nio.charset.StandardCharsets;
 
 public abstract class Customer{
     private final String customerId;
@@ -43,6 +45,28 @@ public abstract class Customer{
         public void setAddress(String address){this.address=address;}
         public String getContactNumber(){return contactNumber;}
         public void setContactNumber(String contactNumber){this.contactNumber=contactNumber;}
+
+        private String passwordHash;
+        public void setPassword(String password){
+            this.passwordHash = hash(password);
+        }
+
+        public boolean checkPassword(String password) {
+            return passwordHash != null && passwordHash.equals(hash(password));
+        }
+
+        private static String hash(String s) {
+            try {
+                byte[] d = MessageDigest.getInstance("SHA-256")
+                        .digest(s.getBytes(StandardCharsets.UTF_8));
+                 StringBuilder sb = new StringBuilder();
+                 for (byte b : d) sb.append(String.format("%02x", b));
+                 return sb.toString();    
+
+            } catch (Exception e) {
+                throw new IllegalStateException(e);
+            }
+        }
 
 
 
