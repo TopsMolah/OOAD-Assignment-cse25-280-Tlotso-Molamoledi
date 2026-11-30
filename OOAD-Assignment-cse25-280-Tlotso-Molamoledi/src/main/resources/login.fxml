@@ -5,6 +5,7 @@
 <?import javafx.scene.control.Hyperlink?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Password?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
@@ -24,11 +25,12 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <Label fx:id="usernameField" prefHeight="18.0" prefWidth="288.0" text="Username" textFill="#603ddf" />
-      <TextField style="-fx-border-color: #79186d;" text="Enter your username" />
-      <Label fx:id="passwordField" prefHeight="18.0" prefWidth="304.0" text="Password" textFill="#603ddf" />
-      <TextField style="-fx-border-color: #79186d;" text="Enter your password" />
+      <Label prefHeight="18.0" prefWidth="288.0" text="Username" textFill="#603ddf" />
+      <TextField style= fx:id="usernameField" prompttext="Enter your username"-fx-border-color: #79186d; />
+      <Label  prefHeight="18.0" prefWidth="304.0" text="Password" textFill="#603ddf" />
+      <TextField fx:id="passwordField" prompttexttext="Enter your password" style="-fx-border-color: #79186d;" text="Enter your password" />
       <Button fx:id="loginButton" mnemonicParsing="false" onAction="#onLogin" text="Login" />
+      <Label fx:id="messageLabel" textFill="RED" />
       <Hyperlink onAction="#onForgotPassword" text="Forgot password?" />
       <Label opacity="0.26" prefHeight="18.0" prefWidth="181.0" text="Top tier fees,rock-bottom interest" textFill="#79186d" />
    </children>
