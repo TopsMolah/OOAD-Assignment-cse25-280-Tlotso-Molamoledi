@@ -11,7 +11,7 @@ public class IndividualCustomer extends Customer{
         this.firstName = firstName;
         this.surname = surname;
     }
-  @Override public String getDisplayName(){return firstName + "" + surname; }  
+  @Override public String getDisplayName(){return firstName + " " + surname; }  
   @Override protected boolean canOpenChequeAccount(){
      return proofOfEmployment != null && !proofOfEmployment.isBlank();
     

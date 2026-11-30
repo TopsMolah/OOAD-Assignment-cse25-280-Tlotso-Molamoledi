@@ -1,5 +1,8 @@
 public class Main{
     public static void main(String[] args){
+        DatabaseManager.init();
+        System.out.println("Database Ready");
+        
         IndividualCustomer c = new IndividualCustomer("C001","Tlotso","Molamoledi","Parakarungu","767474790");
         c.setProofOfEmployment("Employment letter-NASA");
         CompanyCustomer co= new CompanyCustomer("C002","Kalahari Traders","Francistown","765483939");

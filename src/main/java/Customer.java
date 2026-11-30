@@ -1,8 +1,8 @@
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import java.security.MessageDigest;
-import java.nio.charset.StandardCharsets;
 
 public abstract class Customer{
     private final String customerId;
@@ -70,4 +70,6 @@ public abstract class Customer{
 
 
 
-} 
+public String getPasswordHash() { return passwordHash; }
+void setPasswordHash(String h) { this.passwordHash = h; }
+void addLoadedAccount(Account a) { accounts.add(a); }}

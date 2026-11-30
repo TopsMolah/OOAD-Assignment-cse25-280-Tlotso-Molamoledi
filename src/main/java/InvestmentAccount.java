@@ -17,4 +17,6 @@ public class InvestmentAccount extends Account implements Withdrawable, Interest
 
     @Override public boolean withdraw(double amount){ return doWithdraw(amount); }
     @Override public String getAccountType(){return "Investment"; }
- }
+ 
+                InvestmentAccount(){}
+}
