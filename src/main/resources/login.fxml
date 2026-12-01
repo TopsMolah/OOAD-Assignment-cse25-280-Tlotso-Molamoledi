@@ -25,12 +25,12 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <Label prefHeight="18.0" prefWidth="288.0" text="Username" textFill="#603ddf" />
-      <TextField fx:id = "usernameField" promptText="Enter your username" style="-fx-border-color: #79186d;" />
-      <Label prefHeight="18.0" prefWidth="304.0" text="Password" textFill="#603ddf" />
-      <TextField fx:id="passwordField" promptText="Enter your password"  style="-fx-border-color: #79186d;"/>
+      <Label prefHeight="18.0" prefWidth="288.0" text="Username" textFill="#603ddf" maxWidth="Infinity" />
+      <TextField fx:id = "usernameField" promptText="Enter your username" maxWidth="Infinity" style="-fx-border-color: #79186d;" />
+      <Label prefHeight="18.0" prefWidth="304.0" text="Password" textFill="#603ddf" maxWidth="Infinity" />
+      <PasswordField fx:id="passwordField" promptText="Enter your password" style="-fx-border-color: #79186d;"/>
       <Button fx:id="loginButton" mnemonicParsing="false" onAction="#onLogin" text="Login" />
-      <Label fx:id="messageLabel" textFill="red" wrapText="true"/>
+      <Label fx:id="messageLabel" textFill="red" maxWidth="360.0" wrapText="true" textAlignment="CENTER" />
       <Hyperlink onAction="#onForgotPassword" text="Forgot password?" />
       <Label opacity="0.26" prefHeight="18.0" prefWidth="181.0" text="Top tier fees,rock-bottom interest" textFill="#79186d" />
    </children>

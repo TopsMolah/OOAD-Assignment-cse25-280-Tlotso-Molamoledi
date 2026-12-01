@@ -10,7 +10,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="500.0" spacing="10.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+<VBox fx:controller="OpenAccountController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="500.0" spacing="10.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
    <padding>
       <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
    </padding>
@@ -22,14 +22,14 @@
       </Label>
       <Label text="Open a New Account" />
       <ComboBox fx:id="typeCombo" onAction="#onTypeChanged" prefWidth="150.0" />
-      <TextField fx:id="depositField" text="Initial deposit (BWP)" />
-      <TextField fx:id="employerNameField" text="Employer name" />
-      <TextField fx:id="employerAddressField" text="Employer address" />
-      <Label fx:id="messageLabel" prefHeight="18.0" prefWidth="194.0" textFill="#e40a0a" />
+      <TextField fx:id="depositField" promptText="Initial deposit (BWP)" />
+      <TextField fx:id="employerNameField" promptText="Employer name" />
+      <TextField fx:id="employerAddressField" promptText="Employer address" />
+      <Label fx:id="messageLabel" wrapText="true" prefWidth="360.0" textFill="#e40a0a" />
       <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
          <children>
-            <Button fx:id="onOpen" mnemonicParsing="false" text="Open Account button" />
-            <Button fx:id="onCancel" mnemonicParsing="false" text="Cancel button" />
+            <Button mnemonicParsing="false" onAction="#onOpen" text="Open Account" />
+            <Button mnemonicParsing="false" onAction="#onCancel" text="Cancel" />
          </children>
       </HBox>
    </children>

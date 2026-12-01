@@ -60,6 +60,7 @@ public class OpenAccountController {
             typeCombo.getScene().setRoot(
                     FXMLLoader.load(getClass().getResource("/account.fxml")));
         } catch (Exception e) {
+            e.getStackTrace();
             messageLabel.setText("Could not return to the account screen");
         }
     }

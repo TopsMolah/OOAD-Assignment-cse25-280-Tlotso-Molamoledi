@@ -28,7 +28,8 @@ public class LoginController {
             usernameField.getScene().setRoot(
                 FXMLLoader.load(getClass().getResource("/account.fxml")));
         } catch (Exception e) {
-            messageLabel.setText("Could not open the account screen");
+            e.printStackTrace();
+            messageLabel.setText("Could not open the account screen"+ e.getMessage());
         }
 
     }
