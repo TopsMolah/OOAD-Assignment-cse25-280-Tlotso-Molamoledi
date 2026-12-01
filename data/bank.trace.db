@@ -1,3 +1,0 @@
-2026-11-29 23:30:10.516808Z jdbc[3]: exception
-org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TRANSACTION" not found; SQL statement:
-DELETE FROM transaction WHERE account_number = ? [42102-224]
