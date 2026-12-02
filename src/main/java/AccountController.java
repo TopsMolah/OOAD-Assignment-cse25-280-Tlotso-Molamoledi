@@ -115,8 +115,9 @@ public class AccountController {
     
     private void switchTo(String fxml) {
         try {
-            amountField.getScene().setRoot(
-                    FXMLLoader.load(getClass().getResource(fxml)));
+           javafx.scene.Scene scene = amountField.getScene();
+           scene.setRoot(FXMLLoader.load(getClass().getResource(fxml)));
+           scene.getWindow().sizeToScene();
         } catch (Exception e) {
             messageLabel.setText("Could not open screen");
         }

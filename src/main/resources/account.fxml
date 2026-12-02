@@ -12,13 +12,13 @@
 <?import javafx.scene.text.Font?>
 
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" style="-fx-border-color: 79186d; -fx-padding: 20; -fx-border-width: 4;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="AccountController">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="900.0" style="-fx-border-color: 79186d; -fx-padding: 20; -fx-border-width: 4;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="AccountController">
    <center>
       <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
          <children>
             <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="75.0" prefWidth="710.0" text="TOPS BANK" textFill="#79186d" underline="true">
                <font>
-                  <Font size="52.0" />
+                  <Font size="34.0" />
                </font>
             </Label>
             <Label fx:id="welcomeLabel" contentDisplay="CENTER" prefHeight="18.0" prefWidth="754.0" textFill="#603ddf" />

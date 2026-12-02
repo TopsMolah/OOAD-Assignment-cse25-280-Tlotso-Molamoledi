@@ -57,8 +57,13 @@ public class OpenAccountController {
 
     private void goBack() {
         try {
-            typeCombo.getScene().setRoot(
-                    FXMLLoader.load(getClass().getResource("/account.fxml")));
+           javafx.scene.Scene scene = typeCombo.getScene();
+            scene.setRoot(FXMLLoader.load(getClass().getResource("/account.fxml")));
+            javafx.stage.Stage stage=(javafx.stage.Stage)scene.getWindow();
+            stage.setWidth(900);
+            stage.setHeight(560);
+            stage.centerOnScreen();
+
         } catch (Exception e) {
             e.getStackTrace();
             messageLabel.setText("Could not return to the account screen");

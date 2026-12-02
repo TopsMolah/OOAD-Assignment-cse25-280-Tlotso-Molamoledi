@@ -25,8 +25,12 @@ public class LoginController {
         }
         Session.setCustomer(c);
         try {
-            usernameField.getScene().setRoot(
-                FXMLLoader.load(getClass().getResource("/account.fxml")));
+            javafx.scene.Scene scene = usernameField.getScene();
+            scene.setRoot(FXMLLoader.load(getClass().getResource("/account.fxml")));
+            javafx.stage.Stage stage=(javafx.stage.Stage)scene.getWindow();
+            stage.setWidth(900);
+            stage.setHeight(560);
+            stage.centerOnScreen();
         } catch (Exception e) {
             e.printStackTrace();
             messageLabel.setText("Could not open the account screen"+ e.getMessage());

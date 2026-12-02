@@ -6,7 +6,7 @@ public class SampleData {
         person("C001", "Tlotso", "Molamoledi", "Parakarungu", "767474790", "Employment letter-NASA", 1000, 500);
         person("C002", "Kagiso", "Sebina", "Gaborone", "767474791", "Employment letter-BTC", 2500, 800);
         person("C003", "Neo", "Kgosi", "Francistown", "767474792", "Employment letter-Debswana", 1800, 1200);
-        person("C004", "Thato", "Mokgosi", "Maun", "767474793", "Employment letter-Air Botswana", 900, 300);
+        person("C004", "Thato", "Mokgosi", "Maun", "767474793", "Employment letter-Air Botswana", 900, 600);
         person("C005", "Lesedi", "Ramotswe", "Mahalapye", "767474794", "Employment letter-BPC", 3200, 1500);
         person("C006", "Boitumelo", "Seretse", "Serowe", "767474795", "Employment letter-Sechaba", 1500, 600);
         person("C007", "Mpho", "Motsumi", "Molepolole", "767474796", "Employment letter-FNB", 2100, 950);
